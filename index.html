@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaos Gilde — Antonidas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #000; color: #f5f5f7; }
+        .glass-nav { background: rgba(0, 0, 0, 0.8); backdrop-filter: saturate(180%) blur(20px); }
+        .apple-card { background: #1c1c1e; border-radius: 20px; transition: transform 0.3s ease; }
+        .apple-card:hover { transform: scale(1.02); }
+        .text-gradient { background: linear-gradient(180deg, #fff 0%, #a1a1a6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="glass-nav fixed top-0 w-full z-50 border-b border-gray-800">
+        <div class="max-w-5xl mx-auto px-6 py-3 flex justify-between items-center text-sm font-light">
+            <span class="font-semibold tracking-tight">Chaos Gilde</span>
+            <div class="hidden md:flex space-x-8 text-gray-400">
+                <a href="#vision" class="hover:text-white transition">Vision</a>
+                <a href="#progress" class="hover:text-white transition">Progress</a>
+                <a href="#recruitment" class="hover:text-white transition">Recruitment</a>
+                <a href="#apply" class="btn-primary bg-white text-black px-3 py-1 rounded-full font-medium">Bewerben</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-6 text-center">
+        <h2 class="text-sm font-semibold text-orange-500 mb-4 tracking-widest uppercase">Antonidas DE</h2>
+        <h1 class="text-6xl md:text-8xl font-bold text-gradient tracking-tight mb-8">Chaos Gilde.</h1>
+        <p class="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed">
+            Mehr als nur eine Gilde. Eine Gemeinschaft, die im Chaos Ordnung findet und gemeinsam den Content bezwingt.
+        </p>
+        <div class="mt-10 flex justify-center gap-4">
+            <a href="#apply" class="bg-[#0071e3] hover:bg-[#0077ed] text-white px-8 py-3 rounded-full text-lg font-medium">Mitmachen</a>
+            <a href="#progress" class="text-blue-500 hover:underline text-lg py-3">Mehr erfahren ></a>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6 pb-20">
+        
+        <div class="apple-card p-10 flex flex-col justify-between min-h-[400px]">
+            <div>
+                <h3 class="text-3xl font-semibold mb-2">Progress.</h3>
+                <p class="text-gray-400">Aktueller Stand in der World of Warcraft.</p>
+            </div>
+            <div class="mt-8">
+                <div class="flex justify-between border-b border-gray-800 py-4">
+                    <span>Palast der Schatten (HC)</span>
+                    <span class="text-green-500 font-mono">8 / 8</span>
+                </div>
+                <div class="flex justify-between border-b border-gray-800 py-4">
+                    <span>Palast der Schatten (M)</span>
+                    <span class="text-blue-400 font-mono">3 / 8</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="apple-card p-10 flex flex-col justify-between min-h-[400px] bg-gradient-to-br from-indigo-900/20 to-black">
+            <div>
+                <h3 class="text-3xl font-semibold mb-2">Recruitment.</h3>
+                <p class="text-gray-400">Wir suchen Verstärkung für unseren Raid-Kader.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 mt-6">
+                <span class="bg-gray-800 px-4 py-2 rounded-full text-sm">🧙‍♂️ Mage (High)</span>
+                <span class="bg-gray-800 px-4 py-2 rounded-full text-sm">🌑 Warlock (High)</span>
+                <span class="bg-gray-800 px-4 py-2 rounded-full text-sm">🛡️ Tank (Closed)</span>
+                <span class="bg-gray-800 px-4 py-2 rounded-full text-sm">💉 Healer (Low)</span>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="bg-[#1c1c1e] py-12 px-6">
+        <div class="max-w-5xl mx-auto text-xs text-gray-500 leading-relaxed border-t border-gray-800 pt-8">
+            <p class="mb-4">1. Erfordert einen Charakter auf dem Server Antonidas oder verbundene Realms.</p>
+            <p class="mb-4">2. Loot-Verteilung erfolgt fair über Council oder vereinbarte Systeme.</p>
+            <hr class="border-gray-800 mb-8">
+            <div class="flex flex-col md:flex-row justify-between gap-4">
+                <p>Copyright © 2026 Chaos Gilde. Alle Rechte vorbehalten.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:underline">Discord</a>
+                    <a href="#" class="hover:underline">Warcraft Logs</a>
+                    <a href="#" class="hover:underline">Impressum</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
